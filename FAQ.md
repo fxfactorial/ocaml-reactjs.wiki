@@ -1,0 +1,1 @@
+* How can I set the `type` attribute of an `input` element?
